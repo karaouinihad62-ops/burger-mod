@@ -1,0 +1,12 @@
+{
+  "schemaVersion": 1,
+  "id": "wonder_burger",
+  "version": "1.0.0",
+  "name": "Wonder Burger",
+  "description": "A magical burger with random surprises.",
+  "authors": ["Nihad"],
+  "license": "CC0-1.0",
+  "environment": "*",
+  "entrypoints": { "main": ["dev.nihad.wonderburger.WonderBurgerMod"] },
+  "depends": { "fabricloader": ">=0.14.0", "minecraft": "1.16.5", "java": ">=8", "fabric": "*" }
+}

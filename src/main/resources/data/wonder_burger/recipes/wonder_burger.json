@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [" B ", "RCG", " B "],
+  "key": {
+    "B": { "item": "minecraft:bread" },
+    "R": { "item": "minecraft:beetroot" },
+    "C": { "item": "minecraft:cooked_beef" },
+    "G": { "item": "minecraft:golden_carrot" }
+  },
+  "result": { "item": "wonder_burger:wonder_burger" }
+}
